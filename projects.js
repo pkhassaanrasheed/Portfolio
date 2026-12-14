@@ -6,16 +6,8 @@ const projects = [
         tags: ["HTML", "CSS", "JavaScript"],
         liveUrl: "#home",
         sourceUrl: "https://github.com/pkhassaanrasheed"
-    },
-    {
-        title: "Developer Portfolio",
-        description: "A personal portfolio website built with HTML and CSS to show my skills and information.",
-        image: "assests/hero-img.png",
-        tags: ["HTML", "CSS", "JavaScript"],
-        liveUrl: "#home",
-        sourceUrl: "https://github.com/pkhassaanrasheed"
-    },
-
+    }
+    
     // Add a new project by copying the object above and changing its values.
 ];
 
